@@ -29,7 +29,6 @@ They were written for the 2016–2017 ESI observing runs of lensed galaxies (e.g
 | `imutils.py` | Utility routines used for cleaning and processing ESI 2D images: masking columns/rows (optionally replacing them by the median of neighbouring pixels) and masking pixels above/below given thresholds. |
 | `spec_combine.py` | Main script: combines and cleans flux-calibrated, dispersion-corrected echelle spectra of several orders by appropriately treating the overlapping regions; optionally plots each order, the dispersion solution and the full combined spectrum, and writes the result to an ASCII file. |
 | `spec_utils.py` | Library of utility routines used by `spec_combine.py` (and the other scripts) — see below. |
-| `database/` | Example IRAF aperture database file (`aplast`). |
 
 ### Functions in `spec_utils.py`
 
